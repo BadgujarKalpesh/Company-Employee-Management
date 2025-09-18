@@ -1,0 +1,42 @@
+.list-container {
+  background: var(--light-color);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+h1 { margin-top: 0; margin-bottom: 25px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 16px; text-align: left; border-bottom: 1px solid var(--border-color); }
+thead th { font-weight: 600; color: var(--dark-color); font-size: 0.9em; text-transform: uppercase; letter-spacing: 0.5px; }
+tbody tr:hover { background-color: var(--bg-color); }
+.action-cell { text-align: right; }
+.action-btn { text-decoration: none; color: white; padding: 6px 12px; border-radius: 6px; margin-left: 8px; font-size: 0.9em; border: none; cursor: pointer; transition: opacity 0.3s ease; }
+.action-btn:hover { opacity: 0.8; }
+.edit-btn { background-color: var(--primary-color); }
+.delete-btn { background-color: var(--danger-color); }
+.no-data { text-align: center; padding: 50px; color: var(--text-color); font-size: 1.2em; }
+/* ... Keep all existing styles and add these ... */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+.search-wrapper {
+  position: relative;
+}
+.search-wrapper input {
+  padding: 10px 15px 10px 40px;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border-color);
+  width: 300px;
+  font-size: 1rem;
+}
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-color);
+}

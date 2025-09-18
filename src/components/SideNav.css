@@ -1,0 +1,44 @@
+.side-nav {
+  width: 240px;
+  background-color: var(--light-color);
+  padding: 25px;
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-title {
+  font-size: 1.6em;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.side-nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.side-nav li a {
+  display: block;
+  color: var(--text-color);
+  padding: 14px 20px;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  margin-bottom: 10px;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.side-nav li a:hover {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+}
+
+.side-nav li a.active-link {
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  box-shadow: 0 4px 8px rgba(74, 105, 189, 0.3);
+}
